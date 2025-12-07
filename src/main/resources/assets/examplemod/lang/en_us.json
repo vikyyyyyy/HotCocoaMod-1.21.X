@@ -1,0 +1,11 @@
+{   
+    "item.examplemod.hot_cocoa": "Hot Cocoa",
+    "item.examplemod.mug": "Mug",
+    "item.examplemod.mug_mold": "Mold Mug",
+    "item.examplemod.mug_lava":"Lavatte",
+    "item.examplemod.mug_water":"CupOWaer",
+    "item.examplemod.mug_milk":"CupOMilk",
+    "death.attack.mug_lava": "%1$s tried to drink lava from a mug",
+    "death.attack.mug_lava.player": "%1$s drank %2$s's boiling-hot special."
+
+}
